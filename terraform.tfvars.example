@@ -1,0 +1,5 @@
+environment = "dev"
+
+bucket_name = "terraform-ap-angelica-2026"
+
+key_name = "vockey"
